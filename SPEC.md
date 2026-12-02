@@ -6,8 +6,8 @@
 
 The keywords MUST, MUST NOT, SHOULD, SHOULD NOT, MAY are to be interpreted as in RFC 2119.
 
-This kernel is the reference implementation of the IETF draft *Multi-Source
-Corroboration for AI Agent Discovery* (`draft-chandra-agent-registry-corroboration-00`).
+This kernel is the reference implementation of the IETF draft [*Multi-Source
+Corroboration for AI Agent Discovery*](https://datatracker.ietf.org/doc/draft-chandra-agent-registry-corroboration/) (revision `-02`).
 Section numbers below in parentheses cite that draft.
 
 ---

@@ -15,6 +15,8 @@ normalizes any format to one comparable **view**, and a pure **diff** that turns
 the views from all sources into findings. `sm-resolver` is that machinery and
 nothing else — a dependency-free kernel other packages build layers on.
 
+The IETF Internet-Draft [*Multi-Source Corroboration for AI Agent Discovery*](https://datatracker.ietf.org/doc/draft-chandra-agent-registry-corroboration/) specifies the claim model and comparison procedure implemented by this kernel.
+
 ## 1. Problem
 
 A middleman can lie: it can tamper with what it serves, omit a subject it holds,
